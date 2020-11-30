@@ -1,0 +1,9 @@
+Welcome to the S99giseente-veebileht wiki!
+
+Leht jaguneb viieks: pealeht, värskelt mürgised seened, värskelt söödavad seened, kupatusjuhis ja seente asukohad.
+
+Veebilehe eesmärk on tutuvustada Eestis leiduvaid söögiseeni, inimestele, kes soovivad rohkem seentest teada saada ja/või ise metsa seenele minna. Leht tutvustab kahte grupi Eestis leiduvaid  söögiseeni, mis on värskelt mürgised ja söömiseks peab need läbi kuumutama ning mis, värskelt söödavaid. Iga seene juurde on märgitud seene ladina keelne nimi, eemärgiga kui inimesel on soov rohkem infot seene kohta otsida. Lisatud on ka iga seene juurde pilt, et tunneks metsas vastu tuleva seene kergemini ära. Lisaks on eraldi vaheleht kupatusjuhisega ning vaheleht seente asukohtadega Eesti metsades.
+
+Tiimi liikmed: Jolanda Joosep, Moreena Kaas.
+
+Töö jagus meil võrdselt. Jolanda tegi värskelt mürgiste seente ja kupatusjuhise vahelehe baasi. Moreena tegi seente asukoha ja värskelt söödavate seente avalehe baas. Mõlemad muutsime üksteise lehti ja lisasime koodi juurde. Lõpuks valmisid kõik lehed koostöös, nii et mõlemad said panustada igasse lehte.
